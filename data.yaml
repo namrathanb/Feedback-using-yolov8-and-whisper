@@ -1,0 +1,7 @@
+path: C:\Users\namra\OneDrive\Desktop\deepseek\dataset  # Root dataset directory
+train: C:\Users\namra\OneDrive\Desktop\deepseek\dataset\images\train  # Training images directory
+val: C:\Users\namra\OneDrive\Desktop\deepseek\dataset\images\val  # Validation images directory
+
+nc: 2  # Number of classes (should match the length of 'names' list)
+names: ['GOOD','BAD']  # Class names list (length must match 'nc')
+kpt_shape: [10, 3]
